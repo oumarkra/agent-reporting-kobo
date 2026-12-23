@@ -1,0 +1,220 @@
+[
+  {
+    "outil": "controler_qualite",
+    "arguments": {},
+    "resultat": {
+      "fiches_recues": 426,
+      "fiches_retenues": 399,
+      "fiches_exclues": 27,
+      "doublons": 6,
+      "sans_consentement": 5,
+      "age_impossible": 4,
+      "entretien_trop_court": 12,
+      "entretiens_courts_par_enqueteur": {
+        "E04": 12
+      }
+    }
+  },
+  {
+    "outil": "calculer_indicateurs",
+    "arguments": {},
+    "resultat": {
+      "acces_eau": {
+        "valeur": 76.2,
+        "effectif": 399,
+        "intervalle_bas": 71.8,
+        "intervalle_haut": 80.1,
+        "reference": 52.0,
+        "cible": 75.0,
+        "statut": "non concluant",
+        "progres": 24.2
+      },
+      "lavage_mains": {
+        "valeur": 65.2,
+        "effectif": 399,
+        "intervalle_bas": 60.4,
+        "intervalle_haut": 69.7,
+        "reference": 38.0,
+        "cible": 65.0,
+        "statut": "non concluant",
+        "progres": 27.2
+      },
+      "latrine_fonctionnelle": {
+        "valeur": 54.9,
+        "effectif": 390,
+        "intervalle_bas": 49.9,
+        "intervalle_haut": 59.7,
+        "reference": 41.0,
+        "cible": 70.0,
+        "statut": "non atteinte",
+        "progres": 13.9
+      },
+      "satisfaction": {
+        "valeur": 84.2,
+        "effectif": 399,
+        "intervalle_bas": 80.3,
+        "intervalle_haut": 87.5,
+        "reference": 60.0,
+        "cible": 80.0,
+        "statut": "atteinte",
+        "progres": 24.2
+      }
+    }
+  },
+  {
+    "outil": "desagreger",
+    "arguments": {
+      "indicateur": "acces_eau",
+      "dimension": "region"
+    },
+    "resultat": {
+      "groupes": {
+        "Côte-Est": {
+          "valeur": 88.5,
+          "effectif": 113,
+          "intervalle_bas": 81.3,
+          "intervalle_haut": 93.2
+        },
+        "Plaine-Centrale": {
+          "valeur": 82.1,
+          "effectif": 140,
+          "intervalle_bas": 75.0,
+          "intervalle_haut": 87.6
+        },
+        "Savane-Nord": {
+          "valeur": 61.0,
+          "effectif": 146,
+          "intervalle_bas": 52.9,
+          "intervalle_haut": 68.5
+        }
+      }
+    }
+  },
+  {
+    "outil": "desagreger",
+    "arguments": {
+      "indicateur": "acces_eau",
+      "dimension": "sexe"
+    },
+    "resultat": {
+      "groupes": {
+        "femme": {
+          "valeur": 76.4,
+          "effectif": 237,
+          "intervalle_bas": 70.6,
+          "intervalle_haut": 81.3
+        },
+        "homme": {
+          "valeur": 75.9,
+          "effectif": 162,
+          "intervalle_bas": 68.8,
+          "intervalle_haut": 81.9
+        }
+      }
+    }
+  },
+  {
+    "outil": "desagreger",
+    "arguments": {
+      "indicateur": "lavage_mains",
+      "dimension": "region"
+    },
+    "resultat": {
+      "groupes": {
+        "Côte-Est": {
+          "valeur": 68.1,
+          "effectif": 113,
+          "intervalle_bas": 59.1,
+          "intervalle_haut": 76.0
+        },
+        "Plaine-Centrale": {
+          "valeur": 66.4,
+          "effectif": 140,
+          "intervalle_bas": 58.3,
+          "intervalle_haut": 73.7
+        },
+        "Savane-Nord": {
+          "valeur": 61.6,
+          "effectif": 146,
+          "intervalle_bas": 53.6,
+          "intervalle_haut": 69.1
+        }
+      }
+    }
+  },
+  {
+    "outil": "desagreger",
+    "arguments": {
+      "indicateur": "lavage_mains",
+      "dimension": "sexe"
+    },
+    "resultat": {
+      "groupes": {
+        "femme": {
+          "valeur": 70.5,
+          "effectif": 237,
+          "intervalle_bas": 64.4,
+          "intervalle_haut": 75.9
+        },
+        "homme": {
+          "valeur": 57.4,
+          "effectif": 162,
+          "intervalle_bas": 49.7,
+          "intervalle_haut": 64.8
+        }
+      }
+    }
+  },
+  {
+    "outil": "desagreger",
+    "arguments": {
+      "indicateur": "latrine_fonctionnelle",
+      "dimension": "region"
+    },
+    "resultat": {
+      "groupes": {
+        "Côte-Est": {
+          "valeur": 63.3,
+          "effectif": 109,
+          "intervalle_bas": 53.9,
+          "intervalle_haut": 71.8
+        },
+        "Plaine-Centrale": {
+          "valeur": 61.3,
+          "effectif": 137,
+          "intervalle_bas": 53.0,
+          "intervalle_haut": 69.1
+        },
+        "Savane-Nord": {
+          "valeur": 42.4,
+          "effectif": 144,
+          "intervalle_bas": 34.6,
+          "intervalle_haut": 50.5
+        }
+      }
+    }
+  },
+  {
+    "outil": "desagreger",
+    "arguments": {
+      "indicateur": "latrine_fonctionnelle",
+      "dimension": "sexe"
+    },
+    "resultat": {
+      "groupes": {
+        "femme": {
+          "valeur": 53.6,
+          "effectif": 233,
+          "intervalle_bas": 47.2,
+          "intervalle_haut": 59.9
+        },
+        "homme": {
+          "valeur": 56.7,
+          "effectif": 157,
+          "intervalle_bas": 48.9,
+          "intervalle_haut": 64.2
+        }
+      }
+    }
+  }
+]
